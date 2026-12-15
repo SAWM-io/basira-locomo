@@ -450,5 +450,77 @@
   },
   "test": "exact McNemar",
   "control_j_pass1": "298/310 = 96.13%"
+ },
+ "correctly_graded": {
+  "source": "dial481/locomo-audit errors.json at commit 9493fb4b4af4256ed17a18e8fd0b3cfdeec29539 (SHA-256 f298ef46263fada20688a1d672be37d4f488c6da3b19343eea55ae5c1b5fe55e); every error type except WRONG_CITATION",
+  "wrong_reference_questions": 99,
+  "correctly_graded_questions": 1441,
+  "ceiling_on_1540_pct": 93.57,
+  "recall-320": {
+   "pass1": {
+    "j": {
+     "correct": 1414,
+     "n": 1441,
+     "pct": 98.13,
+     "on_1540_pct": 91.82,
+     "accepted_on_wrong_references": 64
+    },
+    "strict": {
+     "correct": 1370,
+     "n": 1441,
+     "pct": 95.07,
+     "on_1540_pct": 88.96,
+     "accepted_on_wrong_references": 48
+    }
+   },
+   "pass2": {
+    "j": {
+     "correct": 1413,
+     "n": 1441,
+     "pct": 98.06,
+     "on_1540_pct": 91.75,
+     "accepted_on_wrong_references": 63
+    },
+    "strict": {
+     "correct": 1368,
+     "n": 1441,
+     "pct": 94.93,
+     "on_1540_pct": 88.83,
+     "accepted_on_wrong_references": 48
+    }
+   }
+  },
+  "recall-160": {
+   "pass1": {
+    "j": {
+     "correct": 1384,
+     "n": 1441,
+     "pct": 96.04
+    },
+    "strict": {
+     "correct": 1316,
+     "n": 1441,
+     "pct": 91.33
+    }
+   },
+   "pass2": {
+    "j": {
+     "correct": 1385,
+     "n": 1441,
+     "pct": 96.11
+    },
+    "strict": {
+     "correct": 1315,
+     "n": 1441,
+     "pct": 91.26
+    }
+   }
+  }
+ },
+ "context_share_of_conversation": {
+  "unit": "tokens, median of the per-question ratio over the 310 questions shared with the full-conversation control",
+  "recall-320": 0.83,
+  "recall-160": 0.41,
+  "note": "conversation_fraction in answers/ is the share of the conversation's turns covered by the recalled evidence (median 0.48 and 0.24), not a share of tokens"
  }
 }
